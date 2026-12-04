@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Objectifs & Habitudes",
+    "slug": "objectifs-habitudes-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "backgroundColor": "#000000",
+    "splash": {
+      "backgroundColor": "#000000"
+    },
+    "android": {
+      "package": "com.monapp.objectifshabitudes",
+      "adaptiveIcon": {
+        "backgroundColor": "#000000"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
